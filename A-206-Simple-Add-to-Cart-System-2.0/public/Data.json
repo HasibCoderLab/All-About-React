@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Bluetooth Headphones",
+    "price": 59.99,
+    "category": "Electronics",
+    "description": "High-quality wireless headphones with deep bass and noise cancellation.",
+    "img": "https://i.ibb.co.com/CKJPXb78/download-1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Smart Fitness Watch",
+    "price": 89.99,
+    "category": "Wearables",
+    "description": "Track your steps, sleep, and workouts with this sleek fitness tracker.",
+    "img": "https://i.ibb.co.com/nNg6zwnW/download-2.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Gaming Mechanical Keyboard",
+    "price": 129.99,
+    "category": "Accessories",
+    "description": "RGB backlit mechanical keyboard with blue switches for ultimate gaming.",
+    "img": "https://i.ibb.co.com/CKstNTPP/download-3.jpg"
+  },
+  {
+    "id": 4,
+    "name": "4K Ultra HD Smart TV",
+    "price": 499.99,
+    "category": "Electronics",
+    "description": "55-inch Smart TV with 4K resolution and built-in streaming apps.",
+    "img": "https://i.ibb.co.com/bMfhBF9f/download-4.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Leather Office Chair",
+    "price": 199.99,
+    "category": "Furniture",
+    "description": "Ergonomic office chair with premium leather and adjustable height.",
+    "img": "https://i.ibb.co.com/0pR2VPtD/download-5.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Men’s Casual Sneakers",
+    "price": 74.99,
+    "category": "Footwear",
+    "description": "Lightweight and comfortable sneakers for everyday wear.",
+    "img": "https://i.ibb.co.com/fzw841TG/download-6.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Women’s Handbag",
+    "price": 89.49,
+    "category": "Fashion",
+    "description": "Stylish handbag with multiple compartments and durable leather finish.",
+    "img":  "https://i.ibb.co.com/Q7wmtNCM/download-7.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Wireless Mouse",
+    "price": 24.99,
+    "category": "Accessories",
+    "description": "Ergonomic wireless mouse with adjustable DPI and long battery life.",
+    "img": "https://i.ibb.co.com/1frN8t7j/download.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Portable Bluetooth Speaker",
+    "price": 49.99,
+    "category": "Electronics",
+    "description": "Compact waterproof speaker with powerful bass and 12-hour battery.",
+    "img":  "https://i.ibb.co.com/b56Chcbk/download-1.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Laptop Backpack",
+    "price": 39.99,
+    "category": "Bags",
+    "description": "Durable, water-resistant backpack with padded laptop compartment.",
+    "img": "https://i.ibb.co.com/78xRbsN/download.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Smart LED Bulb",
+    "price": 19.99,
+    "category": "Home",
+    "description": "Color-changing LED bulb controllable via smartphone app.",
+    "img": "https://i.ibb.co.com/7dC9L9Gc/download.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Electric Kettle",
+    "price": 34.99,
+    "category": "Appliances",
+    "description": "1.7L stainless steel electric kettle with auto shut-off feature.",
+    "img": "https://i.ibb.co.com/Q7qh9GVv/images.jpg"
+  }
+]

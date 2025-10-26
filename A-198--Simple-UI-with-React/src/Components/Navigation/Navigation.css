@@ -1,0 +1,9 @@
+.nav-style{
+background-color: bisque;
+color: cornflowerblue;
+padding: 30px 10px;
+}
+
+.nav-style a {
+    margin: 20px;
+}

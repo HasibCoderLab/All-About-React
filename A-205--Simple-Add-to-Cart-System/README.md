@@ -1,0 +1,35 @@
+# Simple-Add-to-Cart-System
+Simple react project with tailwind-Css 
+
+🌟 Large Screen  
+![Overview](./src/assets/overview/overview-1.png)
+
+⚡ Responsive Design  
+![Overview](./src/assets/overview/overview-2.png)
+
+---
+## 📂 Project File Structure
+```
+Simple-Add-to-Cart-System/
+│── public/
+│   ├── FakeData.json
+│   └── vite.svg
+│
+│── src/
+│   ├── assets/
+│   │   └── overview/
+│   │       ├── overview-1.png
+│   │       └── overview-2.png
+│   └── components/
+│       ├── Placement/
+│       │   └── Placement.jsx
+│       ├── Product/
+│       │   └── Product.jsx
+│       ├── Products/
+│       │   └── Products.jsx
+│       └── SingleCart/
+│           └── SingleCart.jsx
+│
+
+
+```
